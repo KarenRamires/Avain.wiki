@@ -58,10 +58,10 @@ Isto é, comparado aos outros produtos, essa solução atenderá necessidades pr
 ### 3. Registrar atividades e rotina
  - **Benefício**: Critico 
  - **Funcionalidades**:  
-    1. Registrar atividade  
-       - Usuário realiza o cadastro de atividades no sistema  
-    2. Registrar rotina
-       - Usuário realiza o cadastro rotina no sistema  
+    1. Registrar rotina  
+       - Usuário realiza o cadastro de rotina no sistema  
+    2. Registrar atividade
+       - Usuário realiza o cadastro atividades no sistema  
 
 ### 4. Coletar informações de desempenho da turma e aluno  
  - **Benefício**: Critico 
