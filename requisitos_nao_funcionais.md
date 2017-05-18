@@ -4,10 +4,7 @@
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 
 ### 1.1. (RNF001) Padrão nos Navegadores   
-O sistema deverá ter o mesmo padrão nos navegadores Google Chrome e Internet Explorer, ou seja, ele deve funcionar da mesma forma seja qual for o navegador.   
-
-### 1.2. (RNF002) Teclas para Atalho   
-Deve ser possível utilizar teclas de atalho para realizar atividades no sistema.   
+O sistema deverá ter o mesmo padrão nos navegadores Google Chrome e Internet Explorer, ou seja, ele deve funcionar da mesma forma seja qual for o navegador.     
 
 ## 2. Confiabilidade   
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
