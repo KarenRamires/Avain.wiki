@@ -39,7 +39,7 @@ Isto é, comparado aos outros produtos, essa solução atenderá necessidades pr
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Registrar e manter usuário   
+### 1. Registrar usuário   
  - **Benefício**: Critico 
  - **Funcionalidades**:  
     1. Cadastrar Usuário
@@ -47,7 +47,7 @@ Isto é, comparado aos outros produtos, essa solução atenderá necessidades pr
     2. Manter dados pessoais do Usuário  
        - Usuário mantém seus dados pessoais atualizados no sistema; 
 
-#### 2. Registrar e manter alunos e atividades de rotina   
+#### 2. Registrar alunos e atividades de rotina   
  - **Benefício**: Critico 
  - **Funcionalidades**:  
     1. Registrar turma e alunos no sistema  
