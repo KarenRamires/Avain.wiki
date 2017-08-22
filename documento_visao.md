@@ -28,7 +28,7 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 
 ## 4. Descrição do Produto  
- - Para Professores de Educação infantil 
+ - Para Professores de Educação infantil   
  Que necessitam de um produto destinado ao gerenciamento do desempenho dos seus alunos em cada atividade realizada em sala de aula.  
  - Aplicativo para avaliação infantil (Avain)  
  - É um sistema de informação de registro de desempenho das atividades realizadas de cada aluno  
