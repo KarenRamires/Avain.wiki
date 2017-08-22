@@ -6,8 +6,8 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_  
 
 ## 2. Descrição do Problema  
- - O problema de coletar informações do desempenho de crianças da educação infantil nas atividades realizadas durante o ano letivo para através desses registros produzir o parecer descritivo.  
- - Afeta a professores de educação infantil, e seu impacto é a dificuldade em manter os registros diarios atualizados com as atividades desenvolvidas.  
+ - O problema de coletar informações do desempenho de crianças da educação infantil nas atividades realizadas durante o período letivo para através desses registros produzir o parecer descritivo.  
+ - Afeta a professores de educação infantil, e seu impacto é a dificuldade em manter os registros diários atualizados com as atividades desenvolvidas.  
  - Uma solução de sucesso seria o desenvolvimento de um sistema para registrar as informações cotidianamente oportunizando a geração de dados estatísticos sobre os mesmos e assim ser realizadas consultas que permitam acompanhar o desenvolvimento desses estudantes.
 
 
@@ -23,15 +23,15 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 ### Time de Desenvolvimento
 
  1. **Nome**: _Karen Ramires_  
-   - **Descrição**: _Aluna da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017._  
+   - **Descrição**: _Aluna do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do segundo semestre de 2017._  
    - **Responsabilidades**: _Karen Ramires será responsável por gerenciar o projeto, executar a análise, o desenvolvimento, testes, implementação e correções do sistema_   
 
 
 ## 4. Descrição do Produto  
  - Para Professores de Educação infantil 
- Que necessitam de um produto destinado ao gerenciamento do desempenho dos seus alunos em cada atividade realizada em sala de aula  
- - Aplicativo para avaliação infantil Avain  
- - É um sistema de informação de registro das atividades realizadas e do desempenho de cada aluno  
+ Que necessitam de um produto destinado ao gerenciamento do desempenho dos seus alunos em cada atividade realizada em sala de aula.  
+ - Aplicativo para avaliação infantil (Avain)  
+ - É um sistema de informação de registro de desempenho das atividades realizadas de cada aluno  
  - Que tem como principal benefício oferecer recursos para gerenciar as atividades específicas realizada em sala;  
 Isto é, comparado aos outros produtos, essa solução atenderá necessidades próprias e distintas, permitindo uma melhor atuação no acompanhamento e na avaliação de programas, projetos e ações que envolvam a atenção educacional, enquanto outros sistemas tratariam tais temas de modo superficial e não específico, deixando de suprir as demandas que o setor necessita.
  - Ao contrário de outros softwares, como SophiA Gestão Escolar, que são destinados à administração escolar com foco em aspectos financeiros e processos administrativos, sem dar grande atenção às questões pedagógicas. 
